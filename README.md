@@ -1,5 +1,7 @@
 # ACERVUS
 
+![ACERVUS Board](assets/board.png)
+
 **A cultural collection board game.**
 
 ACERVUS is an original board game project centered around collecting, discovering, and preserving iconic cultural works across different decades.
@@ -7,6 +9,13 @@ ACERVUS is an original board game project centered around collecting, discoverin
 Players compete to build their own cultural collections while navigating a shared board, completing objectives, and interacting with other players.
 
 ## The Catalogue
+
+<p align="center">
+  <img src="assets/back-music-card.png" width="180">
+  <img src="assets/back-game-card.png" width="180">
+  <img src="assets/back-book-card.png" width="180">
+  <img src="assets/back-film-card.png" width="180">
+</p>
 
 The initial catalogue consists of 240 collectible cards, divided into four families:
 
