@@ -2,6 +2,9 @@ import pygame
 import os
 from coordinates import square_centers
 
+FPS = 60
+COORD_BASE = 800
+
 pygame.init()
 
 screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
@@ -17,6 +20,8 @@ board = pygame.transform.smoothscale(board, (board_size, board_size))
 
 offset_x = (screen_width - board_size) // 2
 offset_y = (screen_height - board_size) // 2
+
+clock = pygame.time.Clock()
 
 player_position = 1
 player_color = (255, 60, 60)
@@ -45,11 +50,12 @@ while running:
 
     x, y = square_centers[player_position]
 
-    x = int(offset_x + x * board_size / 800)
-    y = int(offset_y + y * board_size / 800)
+    x = int(offset_x + x * board_size / COORD_BASE)
+    y = int(offset_y + y * board_size / COORD_BASE)
 
     pygame.draw.circle(screen, player_color, (x, y), 13)
 
     pygame.display.flip()
+    clock.tick(FPS)
 
 pygame.quit()
